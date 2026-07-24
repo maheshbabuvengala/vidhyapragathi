@@ -21,7 +21,7 @@ const App = () => {
         <SafeAreaView style={styles.splashContainer}>
           <StatusBar backgroundColor="#ffffff" barStyle="dark-content" />
           <Image
-            source={require('./assets/image.png')}
+            source={require('./assets/splash_logo.jpg')}
             style={styles.logo}
             resizeMode="contain"
           />
@@ -63,7 +63,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#ffffff',
   },
   logo: {
-    width: '80%',
+    width: '40%',
     height: 200,
   },
   loading: {
